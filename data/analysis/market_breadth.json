@@ -1,26 +1,10 @@
 {
- "2026-06-05": {
-  "adv_ratio": 0.579,
-  "up": 2937,
-  "down": 2133,
-  "idx_ret": -0.74,
-  "adv_ma5": 0.579,
-  "divergence": true
- },
- "2026-06-08": {
-  "adv_ratio": 0.127,
-  "up": 658,
-  "down": 4519,
-  "idx_ret": -1.7,
-  "adv_ma5": 0.353,
-  "divergence": false
- },
  "2026-06-09": {
   "adv_ratio": 0.631,
   "up": 3194,
   "down": 1864,
   "idx_ret": 1.28,
-  "adv_ma5": 0.446,
+  "adv_ma5": 0.631,
   "divergence": false
  },
  "2026-06-10": {
@@ -28,7 +12,7 @@
   "up": 1496,
   "down": 3626,
   "idx_ret": -0.42,
-  "adv_ma5": 0.407,
+  "adv_ma5": 0.462,
   "divergence": false
  },
  "2026-06-11": {
@@ -36,7 +20,7 @@
   "up": 1333,
   "down": 3786,
   "idx_ret": -0.16,
-  "adv_ma5": 0.378,
+  "adv_ma5": 0.395,
   "divergence": false
  },
  "2026-06-12": {
@@ -44,7 +28,7 @@
   "up": 3685,
   "down": 1433,
   "idx_ret": 1.12,
-  "adv_ma5": 0.406,
+  "adv_ma5": 0.476,
   "divergence": false
  },
  "2026-06-15": {
@@ -957,6 +941,22 @@
   "down": 523,
   "idx_ret": 1.89,
   "adv_ma5": 0.533,
+  "divergence": false
+ },
+ "2026-12-01": {
+  "adv_ratio": 0.294,
+  "up": 1488,
+  "down": 3581,
+  "idx_ret": -0.58,
+  "adv_ma5": 0.52,
+  "divergence": false
+ },
+ "2026-12-02": {
+  "adv_ratio": 0.694,
+  "up": 3494,
+  "down": 1544,
+  "idx_ret": 0.4,
+  "adv_ma5": 0.636,
   "divergence": false
  }
 }
