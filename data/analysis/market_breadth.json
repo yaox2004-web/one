@@ -928,19 +928,19 @@
   "divergence": false
  },
  "2026-12-01": {
-  "adv_ratio": 0.294,
-  "up": 1488,
-  "down": 3581,
+  "adv_ratio": 0.295,
+  "up": 1496,
+  "down": 3576,
   "idx_ret": -0.58,
   "adv_ma5": 0.52,
   "divergence": false
  },
  "2026-12-02": {
-  "adv_ratio": 0.694,
-  "up": 3494,
-  "down": 1544,
+  "adv_ratio": 0.695,
+  "up": 3500,
+  "down": 1538,
   "idx_ret": 0.4,
-  "adv_ma5": 0.636,
+  "adv_ma5": 0.637,
   "divergence": false
  },
  "2026-12-03": {
@@ -948,7 +948,7 @@
   "up": 3364,
   "down": 1684,
   "idx_ret": -0.1,
-  "adv_ma5": 0.703,
+  "adv_ma5": 0.704,
   "divergence": true
  },
  "2026-12-04": {
