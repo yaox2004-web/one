@@ -26,12 +26,12 @@
   },
   "groups": {
     "SOS_全体": {
-      "T1_n": 2110,
+      "T1_n": 2111,
       "T1_winrate": 51.4,
-      "T3_n": 2101,
+      "T3_n": 2102,
       "T3_winrate": 49.5,
-      "T5_n": 2097,
-      "T5_winrate": 49.2,
+      "T5_n": 2098,
+      "T5_winrate": 49.1,
       "T10_n": 2091,
       "T10_winrate": 48.4,
       "T20_n": 2077,
@@ -55,11 +55,11 @@
       "tradeable": true
     },
     "SOS_无前置链背景": {
-      "T1_n": 2097,
-      "T1_winrate": 51.4,
-      "T3_n": 2088,
+      "T1_n": 2098,
+      "T1_winrate": 51.3,
+      "T3_n": 2089,
       "T3_winrate": 49.4,
-      "T5_n": 2084,
+      "T5_n": 2085,
       "T5_winrate": 49.1,
       "T10_n": 2078,
       "T10_winrate": 48.4,
@@ -69,15 +69,15 @@
       "tradeable": true
     },
     "Spring_全体": {
-      "T1_n": 2371,
-      "T1_winrate": 45.9,
-      "T3_n": 2364,
-      "T3_winrate": 44.5,
+      "T1_n": 2372,
+      "T1_winrate": 46.0,
+      "T3_n": 2368,
+      "T3_winrate": 44.6,
       "T5_n": 2364,
       "T5_winrate": 51.4,
       "T10_n": 2359,
       "T10_winrate": 49.8,
-      "T20_n": 2292,
+      "T20_n": 2295,
       "T20_winrate": 56.3,
       "Tmax_avg_return": 3.18,
       "tradeable": true
@@ -127,17 +127,17 @@
       "tradeable": true
     },
     "Spring_非前置链": {
-      "T1_n": 2265,
+      "T1_n": 2266,
       "T1_winrate": 46.1,
-      "T3_n": 2258,
+      "T3_n": 2262,
       "T3_winrate": 44.7,
       "T5_n": 2258,
       "T5_winrate": 51.0,
       "T10_n": 2253,
       "T10_winrate": 49.1,
-      "T20_n": 2188,
+      "T20_n": 2191,
       "T20_winrate": 55.8,
-      "Tmax_avg_return": 2.95,
+      "Tmax_avg_return": 2.94,
       "tradeable": true
     }
   }
